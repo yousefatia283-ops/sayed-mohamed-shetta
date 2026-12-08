@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>السيد محمد شحته | بورتفوليو المشاريع التقنية</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --border: rgba(148, 163, 184, 0.2);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 24px 16px 60px;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 28px;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: var(--accent);
+      font-size: 1.05rem;
+      margin-bottom: 14px;
+      font-weight: 600;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 740px;
+    }
+
+    section.card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 22px;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      color: var(--accent);
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+      color: #ffffff;
+    }
+
+    p {
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .feature-box {
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .feature-box strong {
+      display: block;
+      color: var(--text);
+      margin-bottom: 6px;
+      font-size: 0.98rem;
+    }
+
+    .feature-box span {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .tag {
+      background: rgba(15, 23, 42, 0.7);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 6px 14px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+    }
+
+    .goal-box {
+      background: var(--accent-soft);
+      border-right: 4px solid var(--accent);
+      padding: 16px 18px;
+      border-radius: 10px;
+      margin-top: 14px;
+      color: var(--text);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <span class="badge">كلية الحاسبات وتكنولوجيا المعلومات • الفرقة الأولى</span>
+      <h1>السيد محمد شحته</h1>
+      <div class="subtitle">طالب علوم حاسب وتكنولوجيا المعلومات | مهتم بـ C++ والأنظمة الذكية والهاردوير</div>
+      <p>
+        أعمل على بناء حلول تقنية عملية تجمع بين البرمجة، المستشعرات، والذكاء الاصطناعي لحل مشكلات واقعية،
+        مع التركيز على إمكانية الوصول والأمان وتجربة الاستخدام.
+      </p>
+    </header>
+
+    <section class="card">
+      <h2>المشروع الرئيسي: النظارة الذكية لمساعدة المكفوفين وضعاف البصر</h2>
+      <h3>فكرة المشروع</h3>
+      <p>
+        تصميم نظارة ذكية تستخدم الحساسات والكاميرا والذكاء الاصطناعي لمساعدة المكفوفين وضعاف البصر على التحرك
+        بأمان واستقلالية، والتعرف على الأشياء المحيطة بهم، وقراءة النصوص المطبوعة من خلال تعليمات صوتية.
+      </p>
+
+      <div class="goal-box">
+        <strong>هدف المشروع:</strong> تطوير جهاز ذكي قابل للارتداء يساعد على تحسين إمكانية الوصول والأمان
+        والاستقلالية للأشخاص ذوي الإعاقة البصرية، باستخدام تقنيات الهاردوير والذكاء الاصطناعي.
+      </div>
+
+      <h3 style="margin-top: 22px;">المميزات الرئيسية</h3>
+      <div class="features-grid">
+        <div class="feature-box">
+          <strong>اكتشاف العوائق</strong>
+          <span>اكتشاف العوائق وقياس المسافة بينها وبين المستخدم.</span>
+        </div>
+        <div class="feature-box">
+          <strong>التنبيهات الذكية</strong>
+          <span>إصدار تحذيرات صوتية واهتزازية عند الاقتراب من العوائق.</span>
+        </div>
+        <div class="feature-box">
+          <strong>قراءة النصوص</strong>
+          <span>قراءة الكتب والمستندات واللافتات باستخدام تقنية التعرف على النصوص وتحويلها إلى صوت.</span>
+        </div>
+        <div class="feature-box">
+          <strong>التعرف على الأشياء</strong>
+          <span>تحديد الأشياء المحيطة مثل الأبواب والكراسي والطاولات.</span>
+        </div>
+        <div class="feature-box">
+          <strong>التعرف على العملات</strong>
+          <span>التعرف على العملات الورقية وإخبار المستخدم بقيمتها.</span>
+        </div>
+        <div class="feature-box">
+          <strong>المساعد الصوتي</strong>
+          <span>السماح للمستخدم بالتفاعل مع النظارة من خلال الأوامر الصوتية.</span>
+        </div>
+        <div class="feature-box">
+          <strong>المساعدة في التنقل</strong>
+          <span>توفير إرشادات الاتجاهات وتحديد الموقع.</span>
+        </div>
+        <div class="feature-box">
+          <strong>نظام الطوارئ</strong>
+          <span>إرسال تنبيهات الطوارئ وموقع المستخدم إلى شخص موثوق.</span>
+        </div>
+        <div class="feature-box">
+          <strong>التعرف على الأشخاص</strong>
+          <span>التعرف على الأشخاص المسجلين مسبقًا بموافقتهم.</span>
+        </div>
+        <div class="feature-box">
+          <strong>التصميم الذكي</strong>
+          <span>توفير بطارية قابلة للشحن، وتصميم خفيف الوزن، وأوضاع تشغيل متعددة.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>المهارات والاهتمامات التقنية</h2>
+      <div class="tags">
+        <span class="tag">C++ Programming</span>
+        <span class="tag">Visual Studio & OnlineGDB</span>
+        <span class="tag">Hardware & Sensors Integration</span>
+        <span class="tag">Computer Vision & Assistive Tech</span>
+        <span class="tag">Technical Workshops & IEEE</span>
+        <span class="tag">Team Collaboration</span>
+      </div>
+    </section>
+
+    <footer>
+      السيد محمد شحته • بورتفوليو المشاريع الأكاديمية والتقنية
+    </footer>
+  </div>
+</body>
+</html>
